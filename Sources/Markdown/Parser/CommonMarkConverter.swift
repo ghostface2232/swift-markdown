@@ -618,6 +618,9 @@ struct MarkupParser {
         if !options.contains(.disableSourcePosOpts) {
             cmarkOptions |= CMARK_OPT_SOURCEPOS
         }
+        if options.contains(.cjkFriendlyEmphasis) {
+            cmarkOptions |= CMARK_OPT_CJK_FRIENDLY_EMPHASIS
+        }
         
         let parser = cmark_parser_new(cmarkOptions)
         

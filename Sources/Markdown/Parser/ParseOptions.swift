@@ -30,5 +30,10 @@ public struct ParseOptions: OptionSet, Sendable {
 
     /// Disable including a `data-sourcepos` attribute on all block elements during parsing.
     public static let disableSourcePosOpts = ParseOptions(rawValue: 1 << 4)
+
+    /// Read emphasis and strikethrough by the CJK-friendly amendment to CommonMark
+    /// (`CMARK_OPT_CJK_FRIENDLY_EMPHASIS`): punctuation beside a CJK character does not keep a run from
+    /// opening or closing.
+    public static let cjkFriendlyEmphasis = ParseOptions(rawValue: 1 << 5)
 }
 
