@@ -49,7 +49,7 @@ let package = Package(
 if ProcessInfo.processInfo.environment["SWIFTCI_USE_LOCAL_DEPS"] == nil {
     // Building standalone, so fetch all dependencies remotely.
     package.dependencies += [
-        .package(url: "https://github.com/ghostface2232/swift-cmark.git", revision: "b60633f1d068453bbfff77a22b930db2d813b019"),
+        .package(url: "https://github.com/ghostface2232/swift-cmark.git", revision: "aeba35aed4aba7f548a5ec2725837b2537c6796f"),
     ]
     
     // SwiftPM command plugins are only supported by Swift version 5.6 and later.
